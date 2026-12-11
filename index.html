@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subash Thapa | Official Link Hub</title>
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #151c2c;
+      --card-hover: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --border-color: #263147;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #131b2e 0%, var(--bg-color) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 36px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    /* प्रोफाइल पिक्चरको डिजाइन */
+    .profile-wrapper {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
+    }
+
+    .profile-pic {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background-color: #1e293b;
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+
+    .handle {
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .bio {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 26px;
+      padding: 0 10px;
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      padding: 14px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .link-card:hover, .link-card:active {
+      background-color: var(--card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .link-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      display: block;
+    }
+
+    .link-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .arrow {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    /* प्लेटफर्म अनुसारको रङ */
+    .web { background: rgba(56, 189, 248, 0.15); color: #38bdf8; }
+    .yt  { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
+    .tt  { background: rgba(244, 63, 94, 0.15); color: #f43f5e; }
+    .fb  { background: rgba(59, 130, 246, 0.15); color: #3b82f6; }
+    .th  { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+    .hp  { background: rgba(220, 38, 38, 0.15); color: #f87171; }
+
+    footer {
+      margin-top: 32px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- प्रोफाइल फोटो: आफ्नो फोटोको नाम profile.jpg राखेर index.html भएकै फोल्डरमा राख्नुहोस् -->
+    <div class="profile-wrapper">
+      <img src="profile.jpg" alt="Subash Thapa" class="profile-pic" onerror="this.src='https://ui-avatars.com/api/?name=Subash+Thapa&background=1e293b&color=38bdf8&size=200'">
+    </div>
+
+    <h1>Subash Thapa</h1>
+    <div class="handle">@subash.82 • Subash TechLab</div>
+    <p class="bio">Tech Tutorials • Travel Vlogs • Nepali Literature & Digital Creations</p>
+
+    <div class="links-list">
+
+      <!-- 1. Official Website -->
+      <a href="https://thapasubash82.com.np" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box web">🌐</div>
+          <div>
+            <span class="link-title">Official Website</span>
+            <span class="link-sub">thapasubash82.com.np</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 2. YouTube -->
+      <a href="https://www.youtube.com/@subasinfo" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box yt">▶</div>
+          <div>
+            <span class="link-title">Subash TechLab (YouTube)</span>
+            <span class="link-sub">@subasinfo • Tech & Vlogs</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 3. TikTok Main -->
+      <a href="https://www.tiktok.com/@subash.82" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box tt">♪</div>
+          <div>
+            <span class="link-title">TikTok (@subash.82)</span>
+            <span class="link-sub">Short Tutorials & Live</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 4. TikTok Second Account -->
+      <a href="https://www.tiktok.com/@no..limit82" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box tt">♪</div>
+          <div>
+            <span class="link-title">TikTok (@no..limit82)</span>
+            <span class="link-sub">Creative Clips & Reels</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 5. Facebook Profile / Page -->
+      <a href="https://www.facebook.com/" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box fb">f</div>
+          <div>
+            <span class="link-title">Facebook (Subas Thapa)</span>
+            <span class="link-sub">Profile & Creator Page</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 6. Thopla -->
+      <a href="https://www.thopla.com/@thapa_subash" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box th">●</div>
+          <div>
+            <span class="link-title">Thopla (थोप्ला)</span>
+            <span class="link-sub">@thapa_subash</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- 7. Hamro Patro Circle -->
+      <a href="https://www.hamropatro.com/circle/u/subash.thapa" target="_blank" class="link-card">
+        <div class="link-left">
+          <div class="icon-box hp">ह</div>
+          <div>
+            <span class="link-title">Hamro Patro Circle</span>
+            <span class="link-sub">subash.thapa</span>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+    </div>
+
+    <footer>
+      © 2026 Subash Thapa • Macau
+    </footer>
+  </div>
+
+</body>
+</html>
